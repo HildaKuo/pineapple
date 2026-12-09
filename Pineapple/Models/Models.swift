@@ -59,6 +59,8 @@ final class Workout {
     var name: String
     var startedAt: Date
     var endedAt: Date?
+    /// Set when the workout came from a Hevy import, to avoid duplicates.
+    var hevyID: String?
 
     @Relationship(deleteRule: .cascade, inverse: \WorkoutExercise.workout)
     var entries: [WorkoutExercise] = []
@@ -121,6 +123,8 @@ final class WorkoutSet {
 final class Routine {
     var name: String
     var createdAt: Date
+    /// Set when the routine came from a Hevy import, to avoid duplicates.
+    var hevyID: String?
 
     @Relationship(deleteRule: .cascade, inverse: \RoutineItem.routine)
     var items: [RoutineItem] = []

@@ -49,6 +49,14 @@ struct ProfileView: View {
                     }
                 }
 
+                Section("Data") {
+                    NavigationLink {
+                        HevyImportView()
+                    } label: {
+                        Label("Import from Hevy", systemImage: "square.and.arrow.down")
+                    }
+                }
+
                 Section {
                     Picker("Weight unit", selection: $unit) {
                         ForEach(WeightUnit.allCases) { Text($0.rawValue).tag($0) }

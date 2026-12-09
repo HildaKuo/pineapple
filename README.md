@@ -17,8 +17,9 @@ A simple strength-training logger for iPhone, built with SwiftUI and SwiftData.
 - Progress chart per exercise (est. 1RM, heaviest weight, volume) and personal records
 - Previous weight and reps shown while logging
 - kg or lb
+- Import workout history and routines from Hevy (needs a Hevy Pro API key, stored in the Keychain)
 
-All data stays on the phone. There is no account or server.
+All data stays on the phone. There is no account or server. The only network call is the optional Hevy import.
 
 ## Run it
 
@@ -34,6 +35,7 @@ Requires Xcode 16 or newer and iOS 17 or newer.
 ```
 Pineapple/
   App/       App entry point and tab bar
+  Import/    Hevy API client, importer, Keychain helper
   Models/    SwiftData models, units, built-in exercise list
   Views/     Screens
 ```
